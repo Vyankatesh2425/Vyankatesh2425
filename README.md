@@ -1,19 +1,31 @@
-# 💫 About Me:
-🔭 I’m currently working on<br>Beginner Python projects, SQL queries, and data analysis exercises to build a strong foundation in Data Science.<br><br>👯 I’m looking to collaborate on<br>Entry-level Python and Data Science projects where I can learn, contribute, and grow with a team.<br><br>🤝 I’m looking for help with<br>Real-world data science projects, improving logic building, and understanding industry practices.<br><br>🌱 I’m currently learning<br>Data Science at Technolearn, along with Python, SQL, HTML, CSS, and core data analysis concepts.<br><br>💬 Ask me about<br>Python basics, SQL, beginner data analysis, and my learning journey in data science.<br><br>⚡ Fun fact<br>I’m more focused on building strong fundamentals than rushing into advanced topics.
+# Vyankatesh Gadekar
 
+**Data analytics · Python · SQL · Data visualization**
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/vyankatesh_gadekar_25) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/vyankatesh-gadekar-35b764383) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:vyankateshgadekar25@gmail.com) 
+I use Python and SQL to investigate business questions, test the quality of the underlying data, and explain what a decision-maker can take away from the results.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Vyankatesh2425&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Vyankatesh2425&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Vyankatesh2425&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## Selected analyses
 
----
-[![](https://visitcount.itsvg.in/api?id=Vyankatesh2425&icon=0&color=0)](https://visitcount.itsvg.in)
+### [What drove November sales growth?](https://github.com/Vyankatesh2425/datapulse-retail)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) --># Vyankatesh2425
+I profiled 541,909 retail records and compared two full months of purchases by identified customers. Orders grew **37.7%**, while gross sales grew **11.8%**. The difference matters when planning fulfillment capacity.
 
+[![Retail sales bridge comparing October and November gross sales](https://raw.githubusercontent.com/Vyankatesh2425/datapulse-retail/main/sales-bridge.png)](https://github.com/Vyankatesh2425/datapulse-retail)
+
+[SQL and customer cohorts](https://github.com/Vyankatesh2425/datapulse-retail/blob/main/monthly.sql) · [Duplicate sensitivity](https://github.com/Vyankatesh2425/datapulse-retail/blob/main/sensitivity.csv)
+
+### [What wet-day counts miss across five Indian cities](https://github.com/Vyankatesh2425/india-weather-sql)
+
+I compared 610 city-day observations across five Indian cities. Hyderabad and Bengaluru had **81 and 82 wet days** respectively, yet Hyderabad had nearly twice the estimated precipitation. I used SQL window functions to measure how much rain fell on the five wettest days.
+
+[See the comparison](https://github.com/Vyankatesh2425/india-weather-sql/blob/main/rainfall.png) · [Review the pipeline](https://github.com/Vyankatesh2425/india-weather-sql/blob/main/pipeline.py)
+
+## How I work
+
+- **Prepare** data with pandas and NumPy, check missing values and test duplicate handling.
+- **Analyze** with SQL aggregations, window functions and customer cohorts.
+- **Communicate** the main finding with a chart, a recommendation and the limits of the evidence.
+
+I’m studying data science at Technolearn and welcome collaboration on analytics projects. I also build [tools for AI-assisted workflows](https://github.com/Vyankatesh2425/agent-skills).
+
+[Instagram](https://instagram.com/vyankatesh_gadekar_25) · [LinkedIn](https://www.linkedin.com/in/vyankatesh-gadekar-35b764383) · [Email](mailto:vyankateshgadekar25@gmail.com)
