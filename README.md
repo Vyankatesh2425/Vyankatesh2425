@@ -1,10 +1,20 @@
 # Vyankatesh Gadekar
 
-**Data analytics · Python · SQL · Data visualization**
+**Data analytics with SQL, Power BI, Excel and Python**
 
-I use Python and SQL to investigate business questions, test the quality of the underlying data, and explain what a decision-maker can take away from the results.
+I use transaction, operational and financial data to answer practical questions. My projects include the source data or retrieval steps, calculations and checks behind each conclusion.
 
-## Selected analyses
+## Featured projects
+
+| Business question | Approach | Finding |
+|---|---|---|
+| [When should bike-share teams add coverage?](https://github.com/Vyankatesh2425/bikeshare-demand-sql) | SQL window functions and a holdout year | On weekends and holidays, a noon shift covered 24.3% more recorded trips than an evening shift in the 2012 test. |
+| [Why did Microsoft’s free cash flow fall?](https://github.com/Vyankatesh2425/microsoft-cash-flow-excel) | Excel dashboard and statement reconciliation | FY2025 capital spending grew $2.46 billion more than operating cash flow. |
+| [Which markets have similar sales but different baskets?](https://github.com/Vyankatesh2425/retail-sales-powerbi) | Power BI, Power Query and DAX | EIRE and the Netherlands each generated about £265,000 across 261 and 88 invoices respectively. |
+
+[![Bike-share demand by hour on workdays and off days](https://raw.githubusercontent.com/Vyankatesh2425/bikeshare-demand-sql/main/windows.png)](https://github.com/Vyankatesh2425/bikeshare-demand-sql)
+
+## More analyses
 
 ### [What drove November sales growth?](https://github.com/Vyankatesh2425/datapulse-retail)
 
